@@ -1,0 +1,336 @@
+{
+  "Laboratory Services": {
+    "Haematology": [
+      { "DE": 1, "Test": "HB", "No": 34 },
+      { "DE": 2, "Test": "RBC Count", "No": 12 },
+      { "DE": 3, "Test": "TLC", "No": 5 },
+      { "DE": 4, "Test": "Platelets Count", "No": 88 },
+      { "DE": 5, "Test": "DLC", "No": 23 },
+      { "DE": 6, "Test": "ESR", "No": 41 },
+      { "DE": 7, "Test": "MCV", "No": 19 },
+      { "DE": 8, "Test": "MCH", "No": 7 },
+      { "DE": 9, "Test": "MCHC", "No": 65 },
+      { "DE": 10, "Test": "RDW", "No": 4 },
+      { "DE": 11, "Test": "Blood Group & Rh Type", "No": 72 },
+      { "DE": 12, "Test": "Coombs test", "No": 15 },
+      { "DE": 13, "Test": "Retics", "No": 2 },
+      { "DE": 14, "Test": "PBS/PBF", "No": 91 },
+      { "DE": 15, "Test": "HbA1c", "No": 3 },
+      {
+        "DE": 16,
+        "Test": "Special Stain",
+        "SubTests": [
+          { "name": "MPO", "No": 12 },
+          { "name": "PAS", "No": 1 }
+        ]
+      },
+      { "DE": 17, "Test": "Sickling Test", "No": 50 },
+      { "DE": 18, "Test": "Urine for Hemosiderin", "No": 33 },
+      { "DE": 19, "Test": "BT", "No": 61 },
+      { "DE": 20, "Test": "CT", "No": 29 },
+      { "DE": 21, "Test": "PT-INR", "No": 1 },
+      { "DE": 22, "Test": "APTT", "No": 35 },
+      { "DE": 23, "Test": "Bone Marrow Analysis", "No": 56 },
+      { "DE": 24, "Test": "Aldehyde test", "No": 8 },
+      { "DE": 25, "Test": "MP Total", "No": 101 },
+      {
+        "DE": 26,
+        "Test": "Smear",
+        "SubTests": [
+          { "name": "PF", "No": 10 },
+          { "name": "MP Pos", "No": 11 }
+        ]
+      },
+      { "DE": 28, "Test": "P-MIX", "No": 14 },
+      { "DE": 29, "Test": "MF", "No": 30 },
+      { "DE": 30, "Test": "Pos.", "No": 44 },
+      { "DE": 31, "Test": "LD Bodies", "No": 33 },
+      { "DE": 32, "Test": "Hb Electrophoresis", "No": 159 },
+      { "DE": 33, "Test": "IE cell", "No": 35 },
+      { "DE": 34, "Test": "ALC", "No": 36 },
+      { "DE": 35, "Test": "AEF", "No": 37 },
+      { "DE": 36, "Test": "D-dimer", "No": 38 },
+      { "DE": 37, "Test": "Fac VIII", "No": 40 },
+      { "DE": 38, "Test": "Fac IX", "No": 41 },
+      { "DE": 39, "Test": "Cross Matching", "No": 42 },
+      { "DE": 40, "Test": "Others", "No": 43 }
+    ],
+    "Immunology": [
+      { "DE": 41, "Test": "Pregnancy Test (UPT)", "No": 44 },
+      { "DE": 42, "Test": "ASO", "No": 2 },
+      { "DE": 43, "Test": "CRP", "No": 5 },
+      { "DE": 44, "Test": "RA Factor", "No": 31 },
+      {
+        "DE": 45,
+        "Test": "TPHA",
+        "SubTests": [{ "name": "+Ve", "No": 1 }]
+      },
+      { "DE": 46, "Test": "ANA", "No": 81 },
+      { "DE": 47, "Test": "Anti-dsDNA", "No": 82 },
+      {
+        "DE": 48,
+        "Test": "PRP/ VDRL",
+        "SubTests": [{ "name": "Total", "No": 8 }]
+      },
+      { "DE": 50, "Test": "CA-125", "No": 35 },
+      { "DE": 51, "Test": "CA-19.9", "No": 1 },
+      { "DE": 52, "Test": "CA-15.3", "No": 55 },
+      { "DE": 53, "Test": "Toxo", "No": 1 },
+      { "DE": 54, "Test": "Rubella", "No": 59 },
+      { "DE": 55, "Test": "CMV", "No": 60 },
+      { "DE": 56, "Test": "HSV", "No": 61 },
+      { "DE": 57, "Test": "Measles", "No": 62 },
+      { "DE": 58, "Test": "Echinococcus", "No": 63 },
+      { "DE": 64, "Test": "Amoebiasis", "No": 5 },
+      { "DE": 65, "Test": "PSA", "No": 87 },
+      { "DE": 66, "Test": "Ferritin", "No": 1 },
+      { "DE": 67, "Test": "Cysticercosis", "No": 68 },
+      { "DE": 68, "Test": "Brucella", "No": 2 },
+      { "DE": 69, "Test": "Thyroglobulin", "No": 70 },
+      { "DE": 70, "Test": "Anti TPO", "No": 4 },
+      { "DE": 71, "Test": "Protein Electrophoresis", "No": 72 },
+      { "DE": 72, "Test": "Anti-CCP", "No": 4 },
+      {
+        "DE": 73,
+        "Test": "RK-39",
+        "SubTests": [
+          { "name": "Total", "No": 2 },
+          { "name": "+Ve", "No": 5 }
+        ]
+      },
+      {
+        "DE": 75,
+        "Test": "JE",
+        "SubTests": [
+          { "name": "Total", "No": 31 },
+          { "name": "+Ve", "No": 10 }
+        ]
+      },
+      {
+        "DE": 77,
+        "Test": "Dengue",
+        "SubTests": [{ "name": "Total", "No": 8 }]
+      },
+      {
+        "DE": 80,
+        "Test": "Rapid MP test",
+        "SubTests": [
+          { "name": "Ve PV", "No": 2 },
+          { "name": "Ve PF", "No": 3 },
+          { "name": "Ve P-Mix", "No": 1 }
+        ]
+      },
+      { "DE": 83, "Test": "Mantoux test", "No": 3 },
+      {
+        "DE": 84,
+        "Test": "Chikungunya",
+        "SubTests": [{ "name": "Ve PV", "No": 2 }]
+      },
+      { "DE": 85, "Test": "Scrub Typhus", "No": 7 },
+      { "DE": 86, "Test": "H. Pylori", "No": 114 },
+      { "DE": 87, "Test": "Leptospira", "No": 12 },
+      { "DE": 88, "Test": "Widal Test", "No": 118 },
+      { "DE": 89, "Test": "Others", "No": 1 }
+    ],
+    "Biochemistry": [
+      { "DE": 91, "Test": "Sugar", "No": 183 },
+      { "DE": 92, "Test": "Blood Urea", "No": 12 },
+      { "DE": 93, "Test": "Creatinine", "No": 78 },
+      { "DE": 94, "Test": "Sodium (Na)", "No": 56 },
+      { "DE": 95, "Test": "Potassium (K)", "No": 125 },
+      { "DE": 96, "Test": "Calcium", "No": 22 },
+      { "DE": 97, "Test": "Phosphorus", "No": 5 },
+      { "DE": 98, "Test": "Magnesium", "No": 2 },
+      { "DE": 99, "Test": "Uric acid", "No": 37 },
+      { "DE": 100, "Test": "Total Cholesterol", "No": 130 },
+      { "DE": 101, "Test": "Triglycerides", "No": 4 },
+      { "DE": 102, "Test": "HDL", "No": 104 },
+      { "DE": 103, "Test": "Amylase", "No": 11 },
+      { "DE": 104, "Test": "Micro albumin", "No": 2 },
+      { "DE": 105, "Test": "Bilirubin", "No": 7 },
+      { "DE": 106, "Test": "SGPT", "No": 12 },
+      { "DE": 107, "Test": "Alk Phos", "No": 5 },
+      { "DE": 108, "Test": "SGOT", "No": 6 },
+      { "DE": 109, "Test": "Total Protein", "No": 8 },
+      { "DE": 111, "Test": "Gamma GT", "No": 2 },
+      { "DE": 112, "Test": "24hr Urine Protein", "No": 114 },
+      { "DE": 113, "Test": "24hr urine U/A", "No": 13 },
+      { "DE": 114, "Test": "Creatinine Clearance", "No": 116 },
+      { "DE": 115, "Test": "Iron", "No": 1 },
+      { "DE": 116, "Test": "TIBC", "No": 2 },
+      { "DE": 117, "Test": "CPK-MB", "No": 7 },
+      { "DE": 118, "Test": "CPK-NAC", "No": 120 },
+      { "DE": 119, "Test": "LDH", "No": 1 },
+      { "DE": 120, "Test": "Iso-Trop-I", "No": 122 },
+      { "DE": 121, "Test": "Others", "No": 123 }
+    ],
+    "Bacteriology": [
+      { "DE": 122, "Test": "Gram Stain", "No": 1 },
+      {
+        "DE": 123,
+        "Test": "Culture",
+        "SubTests": [
+          { "name": "Blood", "No": 10 },
+          { "name": "Urine", "No": 18 },
+          { "name": "Body Fluid", "No": 156 },
+          { "name": "Swab", "No": 1 }
+        ]
+      },
+      { "DE": 127, "Test": "Stool", "No": 153 },
+      { "DE": 128, "Test": "Water", "No": 2 },
+      { "DE": 129, "Test": "Pus", "No": 5 },
+      { "DE": 130, "Test": "Sputum", "No": 2 },
+      { "DE": 131, "Test": "CSF", "No": 162 },
+      { "DE": 133, "Test": "Sputum AFB", "No": 2 },
+      { "DE": 134, "Test": "Other AFB", "No": 135 },
+      { "DE": 135, "Test": "Leprosy Smear", "No": 136 },
+      { "DE": 136, "Test": "India Ink Test", "No": 137 },
+      { "DE": 137, "Test": "Anaerobic Culture", "No": 138 },
+      { "DE": 138, "Test": "KOH Test", "No": 2 },
+      { "DE": 139, "Test": "Fungus Culture", "No": 140 },
+      { "DE": 140, "Test": "Others", "No": 141 }
+    ],
+    "Virology": [
+      {
+        "DE": 141,
+        "Test": "HIV RDT",
+        "SubTests": [{ "name": "Total", "No": 3 }]
+      },
+      {
+        "DE": 142,
+        "Test": "HIV ELISA/CLIA",
+        "SubTests": [
+          { "name": "Total", "No": 143 },
+          { "name": "+Ve", "No": 144 }
+        ]
+      },
+      {
+        "DE": 143,
+        "Test": "HBsAg RDT",
+        "SubTests": [
+          { "name": "Total", "No": 3 },
+          { "name": "+Ve", "No": 4 }
+        ]
+      },
+      {
+        "DE": 144,
+        "Test": "HCV RDT",
+        "SubTests": [
+          { "name": "Total", "No": 5 },
+          { "name": "+Ve", "No": 147 }
+        ]
+      },
+      {
+        "DE": 145,
+        "Test": "HCV ELISA/CLIA",
+        "SubTests": [
+          { "name": "Total", "No": 149 },
+          { "name": "+Ve", "No": 150 }
+        ]
+      },
+      {
+        "DE": 146,
+        "Test": "HIV ELISA/CLIA",
+        "SubTests": [{ "name": "Total", "No": 151 }]
+      },
+      {
+        "DE": 149,
+        "Test": "HAV ELISA/CLIA",
+        "SubTests": [
+          { "name": "Total", "No": 152 },
+          { "name": "+Ve", "No": 153 }
+        ]
+      },
+      {
+        "DE": 152,
+        "Test": "HBsAg ELISA/CLIA",
+        "SubTests": [
+          { "name": "Total", "No": 154 },
+          { "name": "+Ve", "No": 155 }
+        ]
+      },
+      {
+        "DE": 153,
+        "Test": "HCV ELISA/CLIA",
+        "SubTests": [
+          { "name": "Total", "No": 156 },
+          { "name": "+Ve", "No": 157 }
+        ]
+      },
+      {
+        "DE": 155,
+        "Test": "HEV ELISA/CLIA",
+        "SubTests": [{ "name": "Total", "No": 158 }]
+      },
+      { "DE": 157, "Test": "Anti-HBs", "No": 159 },
+      { "DE": 158, "Test": "HBeAg", "No": 160 },
+      { "DE": 159, "Test": "Anti-HBe", "No": 161 },
+      { "DE": 160, "Test": "HBcAg", "No": 162 },
+      { "DE": 161, "Test": "Anti HBcAg", "No": 163 },
+      { "DE": 162, "Test": "Western blot", "No": 164 },
+      { "DE": 163, "Test": "CD4 count", "No": 165 },
+      { "DE": 164, "Test": "Viral load", "No": 166 },
+      { "DE": 165, "Test": "Others", "No": 167 }
+    ],
+    "Parasitology": [
+      { "DE": 166, "Test": "Stool R/E", "No": 26 },
+      { "DE": 167, "Test": "Occult blood", "No": 13 },
+      { "DE": 168, "Test": "Reducing sugar", "No": 169 },
+      { "DE": 169, "Test": "Urine R/E", "No": 88 },
+      { "DE": 170, "Test": "Bile salts", "No": 171 },
+      { "DE": 171, "Test": "Bile pigments", "No": 172 },
+      { "DE": 172, "Test": "Urobilinogen", "No": 173 },
+      { "DE": 173, "Test": "Porphobilinogen", "No": 174 },
+      { "DE": 174, "Test": "Acetone", "No": 4 },
+      { "DE": 175, "Test": "Chyle", "No": 176 },
+      { "DE": 176, "Test": "Specific Gravity", "No": 177 },
+      { "DE": 177, "Test": "Bence Jones Protein", "No": 178 },
+      { "DE": 178, "Test": "Semen analysis", "No": 179 },
+      { "DE": 179, "Test": "Others", "No": 180 }
+    ],
+    "Hormone/Endocrine": [
+      { "DE": 180, "Test": "T3", "No": 46 },
+      { "DE": 181, "Test": "T4", "No": 47 },
+      { "DE": 182, "Test": "TSH", "No": 53 },
+      { "DE": 183, "Test": "Cortisol", "No": 1 },
+      { "DE": 184, "Test": "LH", "No": 1 },
+      { "DE": 185, "Test": "FSH", "No": 3 },
+      { "DE": 186, "Test": "Prolactin", "No": 188 },
+      { "DE": 188, "Test": "Oestrogen", "No": 189 },
+      { "DE": 189, "Test": "Progesterone", "No": 190 },
+      { "DE": 190, "Test": "Testosterone", "No": 191 },
+      { "DE": 191, "Test": "Vit. D", "No": 18 },
+      { "DE": 192, "Test": "Vit. B12", "No": 7 },
+      { "DE": 193, "Test": "Others", "No": 194 }
+    ],
+    "Drug Analysis": [
+      { "DE": 194, "Test": "Carbamazepine", "No": 195 },
+      { "DE": 195, "Test": "Cyclosporine", "No": 196 },
+      { "DE": 196, "Test": "Valproic acid", "No": 197 },
+      { "DE": 197, "Test": "Phenytoin", "No": 198 },
+      { "DE": 198, "Test": "Digoxine", "No": 199 },
+      { "DE": 199, "Test": "Tacrolimus", "No": 200 },
+      { "DE": 200, "Test": "Others", "No": 201 }
+    ],
+    "Histopathology/Cytology": [
+      { "DE": 201, "Test": "Biopsy H & E", "No": 202 },
+      { "DE": 202, "Test": "Others", "No": 203 },
+      { "DE": 203, "Test": "Pap", "No": 204 },
+      { "DE": 204, "Test": "Cytology Giemsa", "No": 205 },
+      { "DE": 205, "Test": "Others", "No": 206 }
+    ],
+    "Immuno-Histo Chemistry": [
+      { "DE": 206, "Test": "ER", "No": 207 },
+      { "DE": 207, "Test": "PR", "No": 208 },
+      { "DE": 208, "Test": "S-100", "No": 209 },
+      { "DE": 209, "Test": "Vimentin", "No": 210 },
+      { "DE": 210, "Test": "Cytokeratin", "No": 211 },
+      { "DE": 211, "Test": "Others", "No": 212 }
+    ],
+    "Molecular Lab & Flowcytometry": [
+      { "DE": 213, "Test": "Covid-19 PCR", "No": 214 },
+      { "DE": 214, "Test": "Influenza", "No": 215 },
+      { "DE": 215, "Test": "Leukemia Panel", "No": 216 }
+    ]
+  }
+}

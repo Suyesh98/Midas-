@@ -1,0 +1,137 @@
+.emergency-container {
+  padding: 24px;
+  background: #f7f7f7;
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+}
+
+.emergency-title {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Category Header Row */
+.category-row {
+  background-color: #bfdbfe !important; 
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid #ccc !important;
+}
+
+/* Zebra Row */
+.zebra-row {
+  background-color: #ffffff !important;
+  font-size: 12px;
+  color: #333;
+  transition: background 0.2s ease;
+  border: 1px solid #ccc !important;
+}
+
+/* Normal Row */
+.normal-row {
+  background-color: #f9fafb !important; 
+  font-size: 12px;
+  color: #333;
+  transition: background 0.2s ease;
+  border: 1px solid #ccc !important;
+}
+
+/* Hover effect */
+.zebra-row:hover,
+.normal-row:hover {
+  background-color: #fff7d6 !important; 
+}
+
+/* table borders */
+.ant-table,
+.ant-table-cell {
+  border: 1px solid #ccc !important;
+}
+
+/* Pagination container */
+.ant-pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+  padding: 8px 0;
+}
+
+/* Pagination items (numbers) */
+.ant-pagination-item {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin: 0 4px;
+  min-width: 32px;
+  height: 32px;
+  line-height: 30px;
+  text-align: center;
+  cursor: pointer;
+  background-color: #f7f7f7;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect on pagination numbers */
+.ant-pagination-item:hover {
+  background-color: #e0f2fe;
+  border-color: #90cdf4;
+}
+
+/* Active page number */
+.ant-pagination-item-active {
+  background-color: #3b82f6;
+  border-color: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+/* Disabled buttons (prev/next at ends) */
+.ant-pagination-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Prev/Next buttons */
+.ant-pagination-prev,
+.ant-pagination-next {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin: 0 4px;
+  min-width: 32px;
+  height: 32px;
+  line-height: 30px;
+  text-align: center;
+  background-color: #f7f7f7;
+  transition: all 0.2s ease;
+}
+
+.ant-pagination-prev:hover,
+.ant-pagination-next:hover {
+  background-color: #e0f2fe;
+  border-color: #90cdf4;
+}
+
+/* Ellipsis (…) buttons */
+.ant-pagination-jump-prev,
+.ant-pagination-jump-next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  border: 1px dashed #ccc;
+  border-radius: 6px;
+  background-color: #f7f7f7;
+  color: #555;
+  transition: all 0.2s ease;
+}
+
+.ant-pagination-jump-prev:hover,
+.ant-pagination-jump-next:hover {
+  background-color: #e0f2fe;
+  border-color: #90cdf4;
+  color: #2563eb;
+}
+
+

@@ -1,0 +1,18 @@
+@import "./EmergencyTable.css";
+
+/* Override title for lab */
+.lab-container {
+  padding: 24px;
+  background: #f9fafb;
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+}
+
+.lab-title {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
